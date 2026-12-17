@@ -44,7 +44,7 @@ def main() -> None:
 
     torch.manual_seed(0)
     torch.set_num_threads(4)
-    path = snapshot(MODEL)
+    path = snapshot(MODEL, need="model.safetensors")
     tokenizer = AutoTokenizer.from_pretrained(str(path))
     model = AutoModelForCausalLM.from_pretrained(str(path), dtype=torch.float32).eval()
     vocab = Vocabulary.from_tokenizer_json(path / "tokenizer.json", "<|im_end|>")

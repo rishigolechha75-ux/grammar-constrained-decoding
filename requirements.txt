@@ -1,0 +1,12 @@
+# runtime + tests
+numpy==2.5.5
+numba==0.68.1
+llvmlite==0.50.0
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+referencing==0.37.0
+rpds-py==2026.9.1
+attrs==26.1.0
+pytest==9.2.0
+hypothesis==6.177.0
+ruff==0.17.7

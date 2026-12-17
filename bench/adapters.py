@@ -24,14 +24,21 @@ MODEL = "HuggingFaceTB/SmolLM2-135M-Instruct"
 EOS = "<|im_end|>"
 
 
-def snapshot(repo: str, kind: str = "models") -> Path:
-    """Local snapshot folder of a Hugging Face repo, downloading it if needed."""
-    found = glob.glob(str(HF_HOME / "hub" / f"{kind}--{repo.replace('/', '--')}" / "snapshots" / "*"))
+def snapshot(repo: str, kind: str = "models", need: str = "tokenizer.json") -> Path:
+    """Local snapshot folder of a Hugging Face repo holding ``need``, downloading if needed.
+
+    For models only tokenizer and config files are fetched unless ``need`` asks for weights.
+    """
+    pattern = HF_HOME / "hub" / f"{kind}--{repo.replace('/', '--')}" / "snapshots" / "*"
+    found = [Path(p) for p in glob.glob(str(pattern)) if (Path(p) / need).exists()]
     if found:
-        return Path(found[0])
+        return found[0]
     from huggingface_hub import snapshot_download
 
-    return Path(snapshot_download(repo, repo_type=kind[:-1]))
+    allow = None
+    if kind == "models" and not need.endswith(".safetensors"):
+        allow = ["*.json", "*.txt", "*.model"]
+    return Path(snapshot_download(repo, repo_type=kind[:-1], allow_patterns=allow))
 
 
 def load_tokenizer():
@@ -141,7 +148,7 @@ def load_schemas(subsets: list[str], per_subset: int) -> list[tuple[str, str, st
     """(subset, unique_id, schema text) from the JSONSchemaBench test split, in file order."""
     import pandas as pd
 
-    root = snapshot("epfl-dlab/JSONSchemaBench", "datasets")
+    root = snapshot("epfl-dlab/JSONSchemaBench", "datasets", need="README.md")
     out = []
     for name in subsets:
         df = pd.read_parquet(root / name / "test-00000-of-00001.parquet")

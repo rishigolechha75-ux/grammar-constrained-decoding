@@ -1,0 +1,12 @@
+# benchmarks and generation (on top of requirements.txt)
+# CPU-only torch: pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+transformers==5.27.1
+tokenizers==0.23.3
+huggingface-hub==2.7.0
+safetensors==0.8.0
+xgrammar==0.2.9
+llguidance==1.10.1
+pandas==3.1.2
+pyarrow==26.0.1
+matplotlib==3.11.2
