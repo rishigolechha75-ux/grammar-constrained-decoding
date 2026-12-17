@@ -1,0 +1,185 @@
+{
+ "xgrammar": {
+  "steps": 3967,
+  "tokens_by_cause": {
+   "other-extra": 344595,
+   "special": 22656,
+   "other-missing": 5082,
+   "lone-surrogate": 22,
+   "rejected-walk": 2
+  },
+  "samples": {
+   "other-extra": [
+    [
+     "{\"end_time\": \"6553-11-",
+     "3"
+    ],
+    [
+     "{\"end_time\": \"6553-11-2",
+     "9"
+    ],
+    [
+     "\"end_time\": \"6553-11-22T07:20:",
+     "6"
+    ],
+    [
+     "\": [], \"start_time\": \"9975-10-",
+     "3"
+    ],
+    [
+     "tart_time\": \"9975-10-08T02:00:",
+     "6"
+    ]
+   ],
+   "special": [
+    [
+     "02:00:00-00:00\", \"title\": \"...",
+     "<special>"
+    ],
+    [
+     "02:00:00-00:00\", \"title\": \"...",
+     "<special>"
+    ],
+    [
+     "02:00:00-00:00\", \"title\": \"...",
+     "<special>"
+    ],
+    [
+     "02:00:00-00:00\", \"title\": \"...",
+     "<special>"
+    ],
+    [
+     "02:00:00-00:00\", \"title\": \"...",
+     "<special>"
+    ]
+   ],
+   "lone-surrogate": [
+    [
+     "boration KubEARthorne \u8bf2\": \"\\",
+     "udd"
+    ],
+    [
+     "boration KubEARthorne \u8bf2\": \"\\",
+     "ude"
+    ],
+    [
+     "boration KubEARthorne \u8bf2\": \"\\",
+     "uded"
+    ],
+    [
+     "{\"customer_name\": \"\\",
+     "udd"
+    ],
+    [
+     "{\"customer_name\": \"\\",
+     "ude"
+    ]
+   ],
+   "other-missing": [
+    [
+     "{\"length\": -",
+     "0"
+    ],
+    [
+     "de_numbers\": true, \"length\": -",
+     "0"
+    ],
+    [
+     "{",
+     "\"\\"
+    ],
+    [
+     "{\"",
+     "\\"
+    ],
+    [
+     "{\"",
+     " \\"
+    ]
+   ]
+  }
+ },
+ "llguidance": {
+  "steps": 3353,
+  "tokens_by_cause": {
+   "other-missing": 1621,
+   "non-canonical": 1609,
+   "other-extra": 34,
+   "lone-surrogate": 1
+  },
+  "samples": {
+   "non-canonical": [
+    [
+     "",
+     "{"
+    ],
+    [
+     "{\"",
+     "e"
+    ],
+    [
+     "{\"",
+     "en"
+    ],
+    [
+     "{\"e",
+     "n"
+    ],
+    [
+     "{\"end_",
+     "t"
+    ]
+   ],
+   "other-extra": [
+    [
+     "{\"end_time\": \"6553-11-",
+     "3"
+    ],
+    [
+     "{\"end_time\": \"6553-11-2",
+     "9"
+    ],
+    [
+     "{\"end_time\": \"6553-11-22",
+     "t"
+    ],
+    [
+     "\"end_time\": \"6553-11-22T07:20:",
+     "6"
+    ],
+    [
+     "nd_time\": \"6553-11-22T07:20:31",
+     "z"
+    ]
+   ],
+   "other-missing": [
+    [
+     "02:00:00-00:00\", \"title\": \"...",
+     "\u007f"
+    ],
+    [
+     "{\"dimensions\": {\").",
+     "\u007f"
+    ],
+    [
+     "{\"dimensions\": {\").ascar",
+     "\u007f"
+    ],
+    [
+     "mensions\": {\").ascar pointless",
+     "\u007f"
+    ],
+    [
+     "scar pointless extracurricular",
+     "\u007f"
+    ]
+   ],
+   "lone-surrogate": [
+    [
+     "OI landmark Vert laundrykick{\\",
+     "uda"
+    ]
+   ]
+  }
+ }
+}

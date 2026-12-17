@@ -1,0 +1,173 @@
+{
+  "schemabench": {
+    "schemas": 240,
+    "per_subset": 40,
+    "tokenizer": "SmolLM2-135M-Instruct (49,152 tokens)",
+    "coverage": {
+      "gramask": {
+        "overall": 0.8958333333333334,
+        "by_subset": {
+          "Glaiveai2K": 0.925,
+          "Github_easy": 0.875,
+          "Github_medium": 0.825,
+          "Github_hard": 0.875,
+          "Kubernetes": 1.0,
+          "Snowplow": 0.875
+        }
+      },
+      "xgrammar": {
+        "overall": 0.9958333333333333,
+        "by_subset": {
+          "Glaiveai2K": 1.0,
+          "Github_easy": 1.0,
+          "Github_medium": 0.975,
+          "Github_hard": 1.0,
+          "Kubernetes": 1.0,
+          "Snowplow": 1.0
+        }
+      },
+      "llguidance": {
+        "overall": 0.8958333333333334,
+        "by_subset": {
+          "Glaiveai2K": 0.925,
+          "Github_easy": 0.95,
+          "Github_medium": 0.8,
+          "Github_hard": 0.75,
+          "Kubernetes": 0.975,
+          "Snowplow": 0.975
+        }
+      }
+    },
+    "soundness": {
+      "walks": 196,
+      "valid": 196,
+      "unfinished_walks": 19
+    },
+    "gramask_failures": {
+      "UnsupportedSchema": 22,
+      "GrammarTooLarge": 3
+    },
+    "common_schemas": 184,
+    "common_tokens": 13610,
+    "timing": {
+      "gramask": {
+        "compile_ms_p50": 7.153249986004084,
+        "compile_ms_p90": 187.30390020646277,
+        "compile_ms_max": 1820.0060420203954,
+        "mask_ms_p50": 0.014625024050474167,
+        "mask_ms_p99": 1.0233575804159043,
+        "mask_ms_mean": 0.08870722609828723,
+        "mask_ms_max": 31.418833998031914,
+        "time_to_first_mask_ms_p50": 7.278208446223289,
+        "time_to_first_mask_ms_p90": 187.47609224519815
+      },
+      "xgrammar": {
+        "compile_ms_p50": 35.363332979613915,
+        "compile_ms_p90": 294.09196679480397,
+        "compile_ms_max": 7173.333874961827,
+        "mask_ms_p50": 0.0072499969974160194,
+        "mask_ms_p99": 0.03310439758934081,
+        "mask_ms_mean": 0.008829695433984827,
+        "mask_ms_max": 0.45995903201401234,
+        "time_to_first_mask_ms_p50": 35.38526996271685,
+        "time_to_first_mask_ms_p90": 294.1402292752175
+      },
+      "llguidance": {
+        "compile_ms_p50": 0.5197915306780487,
+        "compile_ms_p90": 1.5340579906478533,
+        "compile_ms_max": 18.67566700093448,
+        "mask_ms_p50": 0.009624985978007317,
+        "mask_ms_p99": 0.07347773469518867,
+        "mask_ms_mean": 0.013559010627654654,
+        "mask_ms_max": 0.8278340101242065,
+        "time_to_first_mask_ms_p50": 0.5743329820688814,
+        "time_to_first_mask_ms_p90": 1.6055205021984882
+      },
+      "gramask-no-summaries": {
+        "compile_ms_p50": 6.071250012610108,
+        "compile_ms_p90": 156.35948319686614,
+        "compile_ms_max": 1271.416292001959,
+        "mask_ms_p50": 0.013957993360236287,
+        "mask_ms_p99": 1.0299844265682605,
+        "mask_ms_mean": 0.09971179677879001,
+        "mask_ms_max": 94.06016604043543,
+        "time_to_first_mask_ms_p50": 6.201020500157028,
+        "time_to_first_mask_ms_p90": 156.65814119274762
+      },
+      "gramask-shared-cache": {
+        "compile_ms_p50": 5.217021011048928,
+        "compile_ms_p90": 136.04468321427743,
+        "compile_ms_max": 1405.5995420203544,
+        "mask_ms_p50": 0.009333016350865364,
+        "mask_ms_p99": 0.7394850440323353,
+        "mask_ms_mean": 0.0553251868416675,
+        "mask_ms_max": 32.42187498835847,
+        "time_to_first_mask_ms_p50": 5.366813013097271,
+        "time_to_first_mask_ms_p90": 136.63609590148593
+      }
+    },
+    "agreement_with_gramask": {
+      "xgrammar": {
+        "schemas": 196,
+        "steps": 15288,
+        "identical_mask_steps": 8599,
+        "identical_fraction": 0.5624672946101518,
+        "schemas_fully_identical": 50,
+        "rejected_gramask_sequence": 12,
+        "tokens_only_in_engine": 2844622,
+        "tokens_only_in_gramask": 9910
+      },
+      "llguidance": {
+        "schemas": 184,
+        "steps": 13554,
+        "identical_mask_steps": 3926,
+        "identical_fraction": 0.2896561900545964,
+        "schemas_fully_identical": 29,
+        "rejected_gramask_sequence": 1,
+        "tokens_only_in_engine": 439027,
+        "tokens_only_in_gramask": 12700
+      },
+      "gramask-no-summaries": {
+        "schemas": 196,
+        "steps": 16071,
+        "identical_mask_steps": 16071,
+        "identical_fraction": 1.0,
+        "schemas_fully_identical": 196,
+        "rejected_gramask_sequence": 0,
+        "tokens_only_in_engine": 0,
+        "tokens_only_in_gramask": 0
+      },
+      "gramask-shared-cache": {
+        "schemas": 196,
+        "steps": 16071,
+        "identical_mask_steps": 16071,
+        "identical_fraction": 1.0,
+        "schemas_fully_identical": 196,
+        "rejected_gramask_sequence": 0,
+        "tokens_only_in_engine": 0,
+        "tokens_only_in_gramask": 0
+      }
+    }
+  },
+  "generation": {
+    "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+    "schemas": 40,
+    "max_new_tokens": 256,
+    "unconstrained": {
+      "parses": 6,
+      "valid": 0,
+      "hit_limit": 4,
+      "tokens": 5732,
+      "tokens_per_s": 71.49404263535543,
+      "mask_share_of_time": 0.0
+    },
+    "constrained": {
+      "parses": 24,
+      "valid": 24,
+      "hit_limit": 16,
+      "tokens": 5821,
+      "tokens_per_s": 68.85009588728445,
+      "mask_share_of_time": 0.004047756491325905
+    }
+  }
+}

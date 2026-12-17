@@ -1,0 +1,967 @@
+{
+ "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+ "n": 40,
+ "max_new_tokens": 256,
+ "rows": [
+  {
+   "id": "schedule_meeting_edf5fbca",
+   "compile_s": 0.008699791971594095,
+   "unconstrained": {
+    "text": "{\"properties\": {\"end_time\": {\"description\": \"The end time of the meeting\", \"format\": \"date-time\", \"type\": \"string\"}, \"participants\": {\"description\": \"Email addresses of the meeting participants\", \"items\": {\"type\": \"string\"}, \"type\": \"array\"}, \"start_time\": {\"description\": \"The start time of the meeting\", \"format\": \"date-time\", \"type\": \"string\"}, \"title\": {\"description\": \"The title of the meeting\", \"type\": \"string\"}}",
+    "tokens": 113,
+    "seconds": 1.2837468750076368,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"end_time\": \"2022-01-01T00:00:00Z\", \"participants\": [\"John Doe\", \"Jane Doe\", \"Bob Smith\"], \"start_time\": \"2022-01-01T00:00:00Z\", \"title\": \"A meeting of the team\", \"type\": \"string\"}",
+    "tokens": 88,
+    "seconds": 1.15410124999471,
+    "mask_seconds": 0.15105374716222286,
+    "hit_limit": false,
+    "parses": true,
+    "valid": true,
+    "mask_p50_ms": 0.05445798160508275
+   }
+  },
+  {
+   "id": "calculate_area_cae07f36",
+   "compile_s": 0.004386832995805889,
+   "unconstrained": {
+    "text": "{\"properties\": {\"dimensions\": {\"properties\": {\"base\": {\"description\": \"The base of the triangle (if applicable)\", \"type\": \"number\"}, \"height\": {\"description\": \"The height of the triangle (if applicable)\", \"type\": \"number\"}, \"length\": {\"description\": \"The length of the rectangle (if applicable)\", \"type\": \"number\"}, \"radius\": {\"description\": \"The radius of the circle (if applicable)\", \"type\": \"number\"}, \"width\": {\"description\": \"The width of the rectangle (if applicable)\", \"type\": \"number\"}}, \"type\": \"object\"}",
+    "tokens": 126,
+    "seconds": 1.623860166000668,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"dimensions\": {\"properties\": {\"base\": {\"description\": \"The base of the triangle (if applicable)\", \"type\": \"number\"}, \"height\": {\"description\": \"The height of the triangle (if applicable)\", \"type\": \"number\"}, \"length\": {\"description\": \"The length of the rectangle (if applicable)\", \"type\": \"number\"}, \"radius\": {\"description\": \"The radius of the circle (if applicable)\", \"type\": \"number\"}, \"width\": {\"description\": \"The width of the rectangle (if applicable)\", \"type\": \"number\"}}, \"required\": [\"shape\", \"dimensions\"], \"type\": \"object\"}, \"shape\": \"circle\", \"dimensions.properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"properties\": {\"",
+    "tokens": 256,
+    "seconds": 2.8402408749680035,
+    "mask_seconds": 0.010522368713282049,
+    "hit_limit": true,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": 0.019771017832681537
+   }
+  },
+  {
+   "id": "analyze_social_media_sentiment_b20b116b",
+   "compile_s": 0.0033650000113993883,
+   "unconstrained": {
+    "text": "Produce one realistic example value for this schema:\n{\"properties\": {\"end_date\": {\"description\": \"The end date for analyzing social media posts\", \"format\": \"date\", \"type\": \"string\"}, \"start_date\": {\"description\": \"The start date for analyzing social media posts\", \"format\": \"date\", \"type\": \"string\"}, \"topic\": {\"description\": \"The topic to analyze social media sentiment for\", \"type\": \"string\"}}, \"required\": [\"topic\", \"start_date\", \"end_date\"], \"type\": \"object\"}",
+    "tokens": 119,
+    "seconds": 1.2967539579840377,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"end_date\": \"2022-01-01\", \"start_date\": \"2022-01-01\", \"topic\": \"Social Media Sentiment Analysis\", \"required\": [\"topic\", \"start_date\", \"end_date\"]}",
+    "tokens": 61,
+    "seconds": 0.8330667080008425,
+    "mask_seconds": 0.004939920909237117,
+    "hit_limit": false,
+    "parses": true,
+    "valid": true,
+    "mask_p50_ms": 0.04431250272318721
+   }
+  },
+  {
+   "id": "calculate_discounted_total_8ebaa9f0",
+   "compile_s": 0.05599495902424678,
+   "unconstrained": {
+    "text": "Produce one realistic example value for this schema.\n\n{\"properties\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"",
+    "tokens": 256,
+    "seconds": 2.8033245840342715,
+    "mask_seconds": 0,
+    "hit_limit": true,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"items\": [{\"discount\": 0.25, \"name\": \"Item 1\", \"price\": 10.99}, {\"discount\": 0.5, \"name\": \"Item 2\", \"price\": 12.99}, {\"discount\": 0.1, \"name\": \"Item 3\", \"price\": 15.99}]}",
+    "tokens": 87,
+    "seconds": 1.2005035830079578,
+    "mask_seconds": 0.005248501023743302,
+    "hit_limit": false,
+    "parses": true,
+    "valid": true,
+    "mask_p50_ms": 0.032167008612304926
+   }
+  },
+  {
+   "id": "generate_password_a8f9d8c6",
+   "compile_s": 0.006205792014952749,
+   "unconstrained": {
+    "text": "{\"properties\": {\"length\": {\"description\": \"The length of the password\", \"type\": \"integer\"}, \"lowercase_letters\": {\"description\": \"Include lowercase letters in the password\", \"type\": \"boolean\"}, \"numbers\": {\"description\": \"Include numbers in the password\", \"type\": \"boolean\"}, \"special_characters\": {\"description\": \"Include special characters in the password\", \"type\": \"boolean\"}, \"uppercase_letters\": {\"description\": \"Include uppercase letters in the password\", \"type\": \"boolean\"}, \"length\": {\"description\": \"The length of the password\", \"type\": \"integer\"}, \"lowercase_letters\": {\"description\": \"Include lowercase letters in the password\", \"type\": \"boolean\"}, \"numbers\": {\"description\": \"Include numbers in the password\", \"type\": \"boolean\"}, \"special_characters\": {\"description\": \"Include special characters in the password\", \"type\": \"boolean\"}, \"uppercase_letters\": {\"description\": \"Include uppercase letters in the password\", \"type\": \"boolean\"}, \"length\": {\"description\": \"The length of the password\", \"type\": \"integer\"}, \"lowercase_letters\": {\"description\": \"",
+    "tokens": 256,
+    "seconds": 4.221190624986775,
+    "mask_seconds": 0,
+    "hit_limit": true,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"length\": 10, \"lowercase_letters\": false, \"numbers\": false, \"special_characters\": false, \"uppercase_letters\": false, \"special_characters: false, \": false, \"lowercase_letters: false, \": false, \"numbers: false, \": false, \"uppercase_letters: false, \": false, \"special_characters: false, \": false, \"lowercase_letters: false, \": false, \"numbers: false, \": false, \"uppercase_letters: false, \": false, \"special_characters: false, \": false, \"lowercase_letters: false, \": false, \"numbers: false, \": false, \"uppercase_letters: false, \": false, \"special_characters: false, \": false, \"lowercase_letters: false, \": false, \"numbers: false, \": false, \"uppercase_letters: false, \": false, \"special_characters: false, \": false, \"lowercase_letters: false, \": false, \"numbers: false, \": false, \"uppercase",
+    "tokens": 256,
+    "seconds": 3.141374166996684,
+    "mask_seconds": 0.011147213052026927,
+    "hit_limit": true,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": 0.013687502359971404
+   }
+  },
+  {
+   "id": "generate_random_password_def83a6c",
+   "compile_s": 0.004947125038597733,
+   "unconstrained": {
+    "text": "Produce one realistic example value for this schema.\n\nJSON Schema:\n{\"properties\": {\"include_lowercase\": {\"description\": \"Whether to include lowercase letters\", \"type\": \"boolean\"}, \"include_numbers\": {\"description\": \"Whether to include numbers\", \"type\": \"boolean\"}, \"include_special_characters\": {\"description\": \"Whether to include special characters\", \"type\": \"boolean\"}, \"include_uppercase\": {\"description\": \"Whether to include uppercase letters\", \"type\": \"boolean\"}, \"length\": {\"description\": \"The length of the password\", \"type\": \"integer\"}}, \"required\": [\"length\"], \"type\": \"object\"}",
+    "tokens": 140,
+    "seconds": 1.534885083034169,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"include_lowercase\": true, \"include_numbers\": true, \"include_special_characters\": true, \"include_uppercase\": true, \"length\": 10, \"description\": \"Password length should be 10 characters long.\", \"type\": \"object\"}",
+    "tokens": 64,
+    "seconds": 0.7881897499901243,
+    "mask_seconds": 0.004549292963929474,
+    "hit_limit": false,
+    "parses": true,
+    "valid": true,
+    "mask_p50_ms": 0.025458051823079586
+   }
+  },
+  {
+   "id": "calculate_area_3a71b75d",
+   "compile_s": 0.005011791014112532,
+   "unconstrained": {
+    "text": "{\"properties\": {\"dimensions\": {\"description\": \"The dimensions of the shape\", \"properties\": {\"base\": {\"description\": \"The base of the triangle\", \"type\": \"number\"}, \"height\": {\"description\": \"The height of the triangle\", \"type\": \"number\"}, \"length\": {\"description\": \"The length of the rectangle\", \"type\": \"number\"}, \"radius\": {\"description\": \"The radius of the circle\", \"type\": \"number\"}, \"width\": {\"description\": \"The width of the rectangle\", \"type\": \"number\"}}, \"type\": \"object\"}",
+    "tokens": 121,
+    "seconds": 1.9016177920275368,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"dimensions\": {\"description\": \"The dimensions of the shape\", \"properties\": {\"base\": {\"description\": \"The base of the triangle\", \"type\": \"number\"}, \"height\": {\"description\": \"The height of the triangle\", \"type\": \"number\"}, \"length\": {\"description\": \"The length of the rectangle\", \"type\": \"number\"}, \"radius\": {\"description\": \"The radius of the circle\", \"type\": \"number\"}, \"width\": {\"description\": \"The width of the rectangle\", \"type\": \"number\"}}, \"type\": \"object\"}, \"shape\": \"circle\", \"required\": [\"shape\", \"dimensions\"], \"type\": \"object\"}",
+    "tokens": 140,
+    "seconds": 1.7568649579770863,
+    "mask_seconds": 0.00241120473947376,
+    "hit_limit": false,
+    "parses": true,
+    "valid": true,
+    "mask_p50_ms": 0.010415969882160425
+   }
+  },
+  {
+   "id": "calculate_area_b9dfbe4c",
+   "compile_s": 0.0042645829962566495,
+   "unconstrained": {
+    "text": "{\"properties\": {\"dimensions\": {\"properties\": {\"base\": {\"description\": \"The base of the shape\", \"type\": \"number\"}, \"height\": {\"description\": \"The height of the shape\", \"type\": \"number\"}, \"length\": {\"description\": \"The length of the shape\", \"type\": \"number\"}, \"radius\": {\"description\": \"The radius of the shape\", \"type\": \"number\"}, \"width\": {\"description\": \"The width of the shape\", \"type\": \"number\"}}, \"type\": \"object\"}}",
+    "tokens": 112,
+    "seconds": 1.4218856249935925,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"dimensions\": {\"properties\": {\"base\": {\"description\": \"The base of the shape\", \"type\": \"number\"}, \"height\": {\"description\": \"The height of the shape\", \"type\": \"number\"}, \"length\": {\"description\": \"The length of the shape\", \"type\": \"number\"}, \"radius\": {\"description\": \"The radius of the shape\", \"type\": \"number\"}, \"width\": {\"description\": \"The width of the shape\", \"type\": \"number\"}}, \"required\": [\"shape\", \"dimensions\"], \"type\": \"object\"}, \"shape\": \"rectangle\", \"dimensions.properties\": {\"properties.base.description\": \"The base of the shape\", \"properties.base.type\": \"number\"}, \"shape.properties.height\": {\"properties.height.description\": \"The height of the shape\", \"properties.height.type\": \"number\"}, \"shape.properties.length\": {\"properties.length.description\": \"The length of the shape\", \"properties.length.type\": \"number\"}, \"shape.properties.width\": {\"properties.width.description\": \"The width of the shape\", \"properties.width.type\": \"number\"}, \"shape.properties.radius\": {\"properties",
+    "tokens": 256,
+    "seconds": 2.834164916013833,
+    "mask_seconds": 0.00280962249962613,
+    "hit_limit": true,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": 0.009292038157582283
+   }
+  },
+  {
+   "id": "search_jobs_3eee6557",
+   "compile_s": 0.0051039159880019724,
+   "unconstrained": {
+    "text": "Produce one realistic example value for this schema.\n{\"properties\": {\"keywords\": {\"description\": \"Keywords to search for in job titles or descriptions\", \"items\": {\"type\": \"string\"}, \"type\": \"array\"}, \"required\": [\"keywords\", \"location\", \"salary_range\"], \"type\": \"object\"}}, \"required\": [\"keywords\", \"location\", \"salary_range\"], \"type\": \"object\"}",
+    "tokens": 89,
+    "seconds": 1.54600524995476,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"keywords\": [\"keywords\", \"description\", \"items\", \"type\", \"location\", \"salary_range\", \"required\", \"type\", \"object\"], \"location\": \"New York\", \"salary_range\": {\"maximum\": 100000, \"minimum\": 50000}, \"required\": [\"keywords\", \"location\", \"salary_range\"], \"type\": \"object\"}",
+    "tokens": 91,
+    "seconds": 1.2927386249648407,
+    "mask_seconds": 0.006300339184235781,
+    "hit_limit": false,
+    "parses": true,
+    "valid": true,
+    "mask_p50_ms": 0.02439599484205246
+   }
+  },
+  {
+   "id": "create_invoice_c6dd12c9",
+   "compile_s": 0.004240209003910422,
+   "unconstrained": {
+    "text": "{\"properties\": {\"customer_name\": {\"description\": \"The customer's name\", \"type\": \"string\"}, \"items\": {\"items\": {\"properties\": {\"name\": {\"description\": \"The name of the item\", \"type\": \"string\"}, \"price\": {\"description\": \"The price of the item\", \"type\": \"number\"}, \"quantity\": {\"description\": \"The quantity of the item\", \"type\": \"integer\"}}, \"required\": [\"customer_name\", \"items\"], \"type\": \"object\"}, \"type\": \"array\"}}",
+    "tokens": 114,
+    "seconds": 1.54413812502753,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"customer_name\": \"John Doe\", \"items\": [{\"name\": \"Item 1\", \"price\": 10.99, \"quantity\": 1}, {\"name\": \"Item 2\", \"price\": 20.99, \"quantity\": 2}, {\"name\": \"Item 3\", \"price\": 30.99, \"quantity\": 3}]}",
+    "tokens": 87,
+    "seconds": 1.0847127500455827,
+    "mask_seconds": 0.0050795829156413674,
+    "hit_limit": false,
+    "parses": true,
+    "valid": true,
+    "mask_p50_ms": 0.026770983822643757
+   }
+  },
+  {
+   "id": "calculate_area_cbf811fb",
+   "compile_s": 0.004373000003397465,
+   "unconstrained": {
+    "text": "Produce one realistic example value for this schema.\n\nJSON Schema:\n{\"properties\": {\"dimensions\": {\"properties\": {\"base\": {\"description\": \"The base of a triangle\", \"type\": \"number\"}, \"height\": {\"description\": \"The height of a triangle\", \"type\": \"number\"}, \"length\": {\"description\": \"The length of a rectangle\", \"type\": \"number\"}, \"radius\": {\"description\": \"The radius of a circle\", \"type\": \"number\"}, \"width\": {\"description\": \"The width of a rectangle\", \"type\": \"number\"}}, \"type\": \"object\"}, \"shape\": {\"description\": \"The geometric shape (e.g. circle, rectangle, triangle)\", \"type\": \"string\"}}, \"required\": [\"shape\", \"dimensions\"], \"type\": \"object\"}",
+    "tokens": 170,
+    "seconds": 1.9854272909578867,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"dimensions\": {\"properties\": {\"base\": {\"description\": \"The base of a triangle\", \"type\": \"number\"}, \"height\": {\"description\": \"The height of a triangle\", \"type\": \"number\"}, \"length\": {\"description\": \"The length of a rectangle\", \"type\": \"number\"}, \"radius\": {\"description\": \"The radius of a circle\", \"type\": \"number\"}, \"width\": {\"description\": \"The width of a rectangle\", \"type\": \"number\"}}, \"shape\": {\"description\": \"The geometric shape (e.g. circle, rectangle, triangle)\", \"type\": \"string\"}}, \"shape\": \"circle\", \"required\": [\"shape\", \"dimensions\"], \"shape: \": \"circle\", \"required\": [\"shape\", \"dimensions\"], \"shape: \": \"circle\", \"required\": [\"shape\", \"dimensions\"], \"shape: \": \"circle\", \"required\": [\"shape\", \"dimensions\"], \"shape: \": \"circle\", \"required\": [\"shape\", \"dimensions\"], \"shape: \": \"circle\", \"required\": [\"shape\", \"dimensions\"], \"shape: \": \"circle\", \"required\": [\"shape\", \"dimensions\"], \"shape: \": \"circle\",",
+    "tokens": 256,
+    "seconds": 3.212458416004665,
+    "mask_seconds": 0.0031382249435409904,
+    "hit_limit": true,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": 0.010395509889349341
+   }
+  },
+  {
+   "id": "calculate_shipping_cost_77ad8fa1",
+   "compile_s": 0.004201541014481336,
+   "unconstrained": {
+    "text": "Produce one realistic example value for this schema.\n\n{\"properties\": {\"destination\": {\"description\": \"The destination for shipping\", \"type\": \"string\"}, \"dimensions\": {\"properties\": {\"height\": {\"description\": \"The height of the item\", \"type\": \"number\"}, \"length\": {\"description\": \"The length of the item\", \"type\": \"number\"}, \"width\": {\"description\": \"The width of the item\", \"type\": \"number\"}}, \"required\": [\"length\", \"width\", \"height\"], \"type\": \"object\"}, \"weight\": {\"description\": \"The weight of the item to be shipped\", \"type\": \"number\"}}, \"required\": [\"weight\", \"dimensions\", \"destination\"], \"type\": \"object\"}",
+    "tokens": 156,
+    "seconds": 1.9210861250176094,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"destination\": \"The destination for shipping\", \"dimensions\": {\"height\": 100, \"length\": 200, \"width\": 300}, \"weight\": 100, \"required\": [\"weight\", \"dimensions\", \"destination\"], \"type\": \"object\"}",
+    "tokens": 62,
+    "seconds": 0.7622326670098118,
+    "mask_seconds": 0.004222164978273213,
+    "hit_limit": false,
+    "parses": true,
+    "valid": true,
+    "mask_p50_ms": 0.02341700019314885
+   }
+  },
+  {
+   "id": "calculate_area_cdde5279",
+   "compile_s": 0.003945915959775448,
+   "unconstrained": {
+    "text": "{\"properties\": {\"base\": {\"description\": \"The base of the triangle (required if shape is triangle)\", \"type\": \"number\"}, \"height\": {\"description\": \"The height of the triangle (required if shape is triangle)\", \"type\": \"number\"}, \"length\": {\"description\": \"The length of the rectangle (required if shape is rectangle)\", \"type\": \"number\"}, \"radius\": {\"description\": \"The radius of the circle (required if shape is circle)\", \"type\": \"number\"}, \"shape\": {\"description\": \"The shape to calculate the area\", \"enum\": [\"circle\", \"rectangle\", \"triangle\"], \"type\": \"string\"}, \"width\": {\"description\": \"The width of the rectangle (required if shape is rectangle)\", \"type\": \"number\"}}, \"required\": [\"shape\"], \"type\": \"object\"}",
+    "tokens": 175,
+    "seconds": 1.9589596249861643,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": true,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"base\": 1, \"height\": 2, \"length\": 3, \"radius\": 4, \"shape\": \"circle\"}",
+    "tokens": 30,
+    "seconds": 0.4959394159959629,
+    "mask_seconds": 0.002922957995906472,
+    "hit_limit": false,
+    "parses": true,
+    "valid": true,
+    "mask_p50_ms": 0.0652919989079237
+   }
+  },
+  {
+   "id": "calculate_area_c04d2e21",
+   "compile_s": 0.005038833012804389,
+   "unconstrained": {
+    "text": "{\"properties\": {\"dimensions\": {\"properties\": {\"base\": {\"description\": \"The base of the triangle\", \"type\": \"number\"}, \"height\": {\"description\": \"The height of the triangle\", \"type\": \"number\"}, \"radius\": {\"description\": \"The radius of the circle\", \"type\": \"number\"}, \"side\": {\"description\": \"The length of a side of the square\", \"type\": \"number\"}}, \"type\": \"object\"}",
+    "tokens": 95,
+    "seconds": 1.5311469999724068,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"dimensions\": {\"properties\": {\"base\": {\"description\": \"The base of the triangle\", \"type\": \"number\"}, \"height\": {\"description\": \"The height of the triangle\", \"type\": \"number\"}, \"radius\": {\"description\": \"The radius of the circle\", \"type\": \"number\"}, \"side\": {\"description\": \"The length of a side of the square\", \"type\": \"number\"}}, \"type\": \"object\"}, \"shape\": \"circle\", \"required\": [\"shape\", \"dimensions\"], \"type\": \"object\"}",
+    "tokens": 114,
+    "seconds": 1.8373588750255294,
+    "mask_seconds": 0.004140712728258222,
+    "hit_limit": false,
+    "parses": true,
+    "valid": true,
+    "mask_p50_ms": 0.011249969247728586
+   }
+  },
+  {
+   "id": "calculate_area_fbf02501",
+   "compile_s": 0.005505124980118126,
+   "unconstrained": {
+    "text": "{\"properties\": {\"dimensions\": {\"properties\": {\"base\": {\"description\": \"The base of the triangle\", \"type\": \"number\"}, \"height\": {\"description\": \"The height of the triangle\", \"type\": \"number\"}, \"radius\": {\"description\": \"The radius of the circle\", \"type\": \"number\"}, \"side\": {\"description\": \"The length of a side for square\", \"type\": \"number\"}}, \"type\": \"object\"}}",
+    "tokens": 95,
+    "seconds": 1.594685332966037,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"dimensions\": {\"properties\": {\"base\": {\"description\": \"The base of the triangle\", \"type\": \"number\"}, \"height\": {\"description\": \"The height of the triangle\", \"type\": \"number\"}, \"radius\": {\"description\": \"The radius of the circle\", \"type\": \"number\"}, \"side\": {\"description\": \"The length of a side for square\", \"type\": \"number\"}}, \"type\": \"object\"}, \"shape\": \"circle\", \"required\": [\"shape\", \"dimensions\"], \"type\": \"object\"}",
+    "tokens": 113,
+    "seconds": 1.9487535000080243,
+    "mask_seconds": 0.0014937882078811526,
+    "hit_limit": false,
+    "parses": true,
+    "valid": true,
+    "mask_p50_ms": 0.012687494745478034
+   }
+  },
+  {
+   "id": "generate_invoice_f323cda7",
+   "compile_s": 0.007640875002834946,
+   "unconstrained": {
+    "text": "{\"properties\": {\"customer_name\": {\"description\": \"The name of the customer\", \"type\": \"string\"}, \"items\": {\"description\": \"The list of items in the invoice\", \"items\": {\"properties\": {\"description\": {\"description\": \"The description of the item\", \"type\": \"string\"}, \"price\": {\"description\": \"The price of the item\", \"type\": \"number\"}, \"quantity\": {\"description\": \"The quantity of the item\", \"type\": \"integer\"}}, \"required\": [\"customer_name\", \"items\"], \"type\": \"object\"}, \"type\": \"array\"}}",
+    "tokens": 127,
+    "seconds": 2.2576325840200298,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"customer_name\": \"John Doe\", \"items\": [{\"description\": \"The name of the customer\", \"price\": 10.99, \"quantity\": 5}, {\"description\": \"The description of the item\", \"price\": 5.99, \"quantity\": 1}, {\"description\": \"The description of the item\", \"price\": 10.99, \"quantity\": 5}]}",
+    "tokens": 92,
+    "seconds": 1.7132498330320232,
+    "mask_seconds": 0.006263287097681314,
+    "hit_limit": false,
+    "parses": true,
+    "valid": true,
+    "mask_p50_ms": 0.031333009246736765
+   }
+  },
+  {
+   "id": "calculate_discounted_price_6eb0a6c0",
+   "compile_s": 0.008724583021830767,
+   "unconstrained": {
+    "text": "Produce one realistic example value for this schema.\n\n{\"properties\": {\"discounts\": {\"description\": \"The list of discounts to be applied\", \"items\": {\"properties\": {\"description\": {\"description\": \"A description of the discount\", \"type\": \"string\"}, \"percentage\": {\"description\": \"The discount percentage as a decimal\", \"type\": \"number\"}}, \"required\": [\"percentage\"], \"type\": \"object\"}, \"type\": \"array\"}, \"original_price\": {\"description\": \"The original price of the item\", \"type\": \"number\"}}, \"required\": [\"original_price\", \"discounts\"], \"type\": \"object\"}",
+    "tokens": 138,
+    "seconds": 2.5351988750044256,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"discounts\": [{\"description\": \"The list of discounts to be applied\", \"percentage\": 0.2}, {\"description\": \"The discount percentage as a decimal\", \"percentage\": 0.2}, {\"description\": \"The discount percentage as a decimal\", \"percentage\": 0.2}, {\"description\": \"The discount percentage as a decimal\", \"percentage\": 0.2}, {\"description\": \"The discount percentage as a decimal\", \"percentage\": 0.2}, {\"description\": \"The discount percentage as a decimal\", \"percentage\": 0.2}, {\"description\": \"The discount percentage as a decimal\", \"percentage\": 0.2}, {\"description\": \"The discount percentage as a decimal\", \"percentage\": 0.2}, {\"description\": \"The discount percentage as a decimal\", \"percentage\": 0.2}, {\"description\": \"The discount percentage as a decimal\", \"percentage\": 0.2}, {\"description\": \"The discount percentage as a decimal\", \"percentage\": 0.2}, {\"description\": \"The discount percentage as a decimal\", \"percentage\": 0.2}, {\"description\": \"The discount percentage as a decimal\", \"percentage\": 0.2}, {\"description",
+    "tokens": 256,
+    "seconds": 4.773204666969832,
+    "mask_seconds": 0.00783805747050792,
+    "hit_limit": true,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": 0.015208031982183456
+   }
+  },
+  {
+   "id": "calculate_area_9f489ec5",
+   "compile_s": 0.00996641704114154,
+   "unconstrained": {
+    "text": "{\"properties\": {\"dimensions\": {\"properties\": {\"height\": {\"description\": \"The height of the triangle\", \"type\": \"number\"}, \"length\": {\"description\": \"The length of the rectangle or triangle\", \"type\": \"number\"}, \"radius\": {\"description\": \"The radius of the circle\", \"type\": \"number\"}, \"width\": {\"description\": \"The width of the rectangle\", \"type\": \"number\"}}, \"required\": [\"radius\", \"length\", \"width\", \"height\"], \"type\": \"object\"}, \"shape\": {\"description\": \"The type of geometric shape (e.g. circle, rectangle, triangle)\", \"type\": \"string\"}}",
+    "tokens": 139,
+    "seconds": 2.673851667030249,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"dimensions\": {\"height\": 10, \"length\": 20, \"radius\": 30, \"width\": 40, \"height_type\": \"circle\", \"shape\": \"circle\"}, \"shape\": \"circle\"}",
+    "tokens": 51,
+    "seconds": 1.1255104999872856,
+    "mask_seconds": 0.006992291018832475,
+    "hit_limit": false,
+    "parses": true,
+    "valid": true,
+    "mask_p50_ms": 0.04377099685370922
+   }
+  },
+  {
+   "id": "generate_invoice_20f856ec",
+   "compile_s": 0.012358041014522314,
+   "unconstrained": {
+    "text": "{\"properties\": {\"customer_name\": {\"description\": \"The name of the customer\", \"type\": \"string\"}, \"items\": {\"description\": \"The list of items in the invoice\", \"items\": {\"properties\": {\"name\": {\"description\": \"The name of the item\", \"type\": \"string\"}, \"price\": {\"description\": \"The price of the item\", \"type\": \"number\"}, \"quantity\": {\"description\": \"The quantity of the item\", \"type\": \"integer\"}}, \"required\": [\"customer_name\", \"items\"], \"type\": \"object\"}, \"type\": \"array\"}, \"tax_rate\": {\"description\": \"The tax rate to apply\", \"type\": \"number\"}}, \"required\": [\"customer_name\", \"items\"], \"type\": \"object\"}",
+    "tokens": 165,
+    "seconds": 3.916182207991369,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": true,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"customer_name\": \"John Doe\", \"items\": [{\"name\": \"Item 1\", \"price\": 10.99, \"quantity\": 1}, {\"name\": \"Item 2\", \"price\": 20.99, \"quantity\": 2}, {\"name\": \"Item 3\", \"price\": 30.99, \"quantity\": 3}]}",
+    "tokens": 87,
+    "seconds": 1.081079583032988,
+    "mask_seconds": 0.0026719161542132497,
+    "hit_limit": false,
+    "parses": true,
+    "valid": true,
+    "mask_p50_ms": 0.02500001573935151
+   }
+  },
+  {
+   "id": "calculate_discounted_price_04d59cce",
+   "compile_s": 0.004616292018909007,
+   "unconstrained": {
+    "text": "Produce one realistic example value for this schema.\n\n{\"properties\": {\"discounts\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items\": {\"items",
+    "tokens": 256,
+    "seconds": 3.2145089579862542,
+    "mask_seconds": 0,
+    "hit_limit": true,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"discounts\": [{\"expiry_date\": \"2022-01-01\", \"percentage\": 0.5}, {\"expiry_date\": \"2022-01-02\", \"percentage\": 0.5}, {\"expiry_date\": \"2022-01-03\", \"percentage\": 0.5}, {\"expiry_date\": \"2022-01-04\", \"percentage\": 0.5}, {\"expiry_date\": \"2022-01-05\", \"percentage\": 0.5}, {\"expiry_date\": \"2022-01-06\", \"percentage\": 0.5}, {\"expiry_date\": \"2022-01-07\", \"percentage\": 0.5}, {\"expiry_date\": \"2022-01-08\", \"percentage\": 0.5}, {\"expiry_date\": \"2022-01-09\", \"percentage\": 0.5}, {\"expiry_date\": \"2022-01-1",
+    "tokens": 256,
+    "seconds": 3.9335719590308145,
+    "mask_seconds": 0.005796000186819583,
+    "hit_limit": true,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": 0.013062992366030812
+   }
+  },
+  {
+   "id": "create_invoice_731fed23",
+   "compile_s": 0.004862709029112011,
+   "unconstrained": {
+    "text": "{\"properties\": {\"customer_email\": {\"description\": \"The email address of the customer\", \"type\": \"string\"}, \"customer_name\": {\"description\": \"The name of the customer\", \"type\": \"string\"}, \"items\": {\"items\": {\"properties\": {\"item_name\": {\"description\": \"The name of the item\", \"type\": \"string\"}, \"item_price\": {\"description\": \"The price of the item\", \"type\": \"number\"}, \"quantity\": {\"description\": \"The quantity of the item\", \"type\": \"integer\"}}, \"required\": [\"customer_name\", \"customer_email\", \"items\"], \"type\": \"object\"}, \"type\": \"array\"}}",
+    "tokens": 146,
+    "seconds": 3.3753590420237742,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"customer_email\": \"example.com\", \"customer_name\": \"example\", \"items\": [{\"item_name\": \"example_item\", \"item_price\": 10.99, \"quantity\": 1}, {\"item_name\": \"example_item_2\", \"item_price\": 20.99, \"quantity\": 1}, {\"item_name\": \"example_item_3\", \"item_price\": 30.99, \"quantity\": 1}, {\"item_name\": \"example_item_4\", \"item_price\": 40.99, \"quantity\": 1}, {\"item_name\": \"example_item_5\", \"item_price\": 50.99, \"quantity\": 1}, {\"item_name\": \"example_item_6\", \"item_price\": 60.99, \"quantity\": 1}, {\"item_name\": \"example_item_7\", \"item_price\": 70.99, \"quantity\": 1}, {\"item_name\": \"example_item_8\", \"item_price\": 80.99, \"quantity",
+    "tokens": 256,
+    "seconds": 7.972276082960889,
+    "mask_seconds": 0.008935054764151573,
+    "hit_limit": true,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": 0.014999997802078724
+   }
+  },
+  {
+   "id": "search_hotels_499b6dc9",
+   "compile_s": 0.004409375018440187,
+   "unconstrained": {
+    "text": "{\"properties\": {\"amenities\": {\"description\": \"The amenities required in the hotel\", \"items\": {\"type\": \"string\"}, \"type\": \"array\"}, \"check_in_date\": {\"description\": \"The check-in date for the hotel\", \"type\": \"string\"}, \"check_out_date\": {\"description\": \"The check-out date for the hotel\", \"type\": \"string\"}, \"location\": {\"description\": \"The location to search for hotels\", \"type\": \"string\"}}, \"required\": [\"location\", \"check_in_date\", \"check_out_date\"], \"type\": \"object\"}",
+    "tokens": 132,
+    "seconds": 1.6485010419855826,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": true,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"amenities\": [\"amenities\", \"description\", \"items\", \"type\", \"description\", \"items\", \"type\", \"description\", \"items\", \"type\", \"description\", \"items\", \"type\", \"description\", \"items\", \"type\", \"description\", \"items\", \"type\", \"description\", \"items\", \"type\", \"description\", \"items\", \"type\", \"description\", \"items\", \"type\", \"description\", \"items\", \"type\", \"description\", \"items\", \"type\", \"description\", \"items\", \"type\", \"description\", \"items\", \"type\", \"description\", \"items\", \"type\", \"description\", \"items\", \"type\", \"description\", \"items\", \"type\", \"description\", \"items\", \"type\", \"description\", \"items\", \"type\", \"description\", \"items\", \"type\", \"description\", \"items\", \"type\", \"description\", \"items\", \"type\", \"description\", \"items\", \"type\", \"description\", \"items\", \"type\", \"description\", \"items\", \"type\", \"description\", \"items\", \"type\", \"description\", \"items\", \"type\", \"description\", \"items\", \"type\", \"description\", \"items",
+    "tokens": 256,
+    "seconds": 3.222437541000545,
+    "mask_seconds": 0.00463930272962898,
+    "hit_limit": true,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": 0.013499986380338669
+   }
+  },
+  {
+   "id": "search_news_3dff8ec5",
+   "compile_s": 0.004274666018318385,
+   "unconstrained": {
+    "text": "{\"properties\": {\"date_range\": {\"properties\": {\"end_date\": {\"description\": \"The end date of the news search in YYYY-MM-DD format\", \"type\": \"string\"}, \"start_date\": {\"description\": \"The start date of the news search in YYYY-MM-DD format\", \"type\": \"string\"}}, \"required\": [\"start_date\", \"end_date\"], \"type\": \"object\"}, \"keywords\": {\"description\": \"The keywords to search for\", \"items\": {\"type\": \"string\"}, \"type\": \"array\"}}, \"required\": [\"keywords\", \"date_range\"], \"type\": \"object\"}",
+    "tokens": 141,
+    "seconds": 1.7229986659949645,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": true,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"date_range\": {\"end_date\": \"2022-01-01\", \"start_date\": \"2022-01-01\"}, \"keywords\": [\"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\", \"description\",",
+    "tokens": 256,
+    "seconds": 3.130142208014149,
+    "mask_seconds": 0.005482632201164961,
+    "hit_limit": true,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": 0.012937525752931833
+   }
+  },
+  {
+   "id": "calculate_area_fc59ddf9",
+   "compile_s": 0.005687916011083871,
+   "unconstrained": {
+    "text": "{\"properties\": {\"dimensions\": {\"properties\": {\"base\": {\"description\": \"The base of the triangle (if shape is triangle)\", \"type\": \"number\"}, \"height\": {\"description\": \"The height of the triangle (if shape is triangle)\", \"type\": \"number\"}, \"length\": {\"description\": \"The length of the rectangle (if shape is rectangle)\", \"type\": \"number\"}, \"radius\": {\"description\": \"The radius of the circle (if shape is circle)\", \"type\": \"number\"}, \"width\": {\"description\": \"The width of the rectangle (if shape is rectangle)\", \"type\": \"number\"}}, \"type\": \"object\"}",
+    "tokens": 136,
+    "seconds": 1.8291247090091929,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"dimensions\": {\"properties\": {\"base\": {\"description\": \"The base of the triangle (if shape is triangle)\", \"type\": \"number\"}, \"height\": {\"description\": \"The height of the triangle (if shape is triangle)\", \"type\": \"number\"}, \"length\": {\"description\": \"The length of the rectangle (if shape is rectangle)\", \"type\": \"number\"}, \"radius\": {\"description\": \"The radius of the circle (if shape is circle)\", \"type\": \"number\"}, \"width\": {\"description\": \"The width of the rectangle (if shape is rectangle)\", \"type\": \"number\"}}, \"required\": [\"shape\", \"dimensions\"], \"type\": \"object\"}, \"shape\": \"circle\", \"dimensions.properties\": {\"properties\": {\"base\": {\"description\": \"The base of the triangle (if shape is triangle)\", \"type\": \"number\"}, \"height\": {\"description\": \"The height of the triangle (if shape is triangle)\", \"type\": \"number\"}, \"length\": {\"description\": \"The length of the rectangle (if shape is rectangle)\", \"type\": \"number\"}, \"radius\": {\"description\": \"The radius of the circle (if shape is circle)\", \"type\": \"number\"}, \"width\":",
+    "tokens": 256,
+    "seconds": 3.204042457975447,
+    "mask_seconds": 0.003759665123652667,
+    "hit_limit": true,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": 0.013833516277372837
+   }
+  },
+  {
+   "id": "calculate_age_difference_deb6496e",
+   "compile_s": 0.0036765419645234942,
+   "unconstrained": {
+    "text": "{\"properties\": {\"person1\": {\"properties\": {\"birthdate\": {\"description\": \"The birthdate of the first person in the format YYYY-MM-DD\", \"type\": \"string\"}, \"name\": {\"description\": \"The name of the first person\", \"type\": \"string\"}}, \"type\": \"object\"}, \"required\": [\"person1\", \"person2\"], \"type\": \"object\"}",
+    "tokens": 86,
+    "seconds": 1.0066751249833032,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"person1\": {\"properties\": {\"birthdate\": {\"description\": \"The birthdate of the first person in the format YYYY-MM-DD\", \"type\": \"string\"}, \"name\": {\"description\": \"The name of the first person\", \"type\": \"string\"}}, \"type\": \"object\"}, \"person2\": {\"properties\": {\"birthdate\": {\"description\": \"The birthdate of the second person in the format YYYY-MM-DD\", \"type\": \"string\"}, \"name\": {\"description\": \"The name of the second person\", \"type\": \"string\"}}, \"type\": \"object\"}}",
+    "tokens": 134,
+    "seconds": 1.6609511250280775,
+    "mask_seconds": 0.0050782872713170946,
+    "hit_limit": false,
+    "parses": true,
+    "valid": true,
+    "mask_p50_ms": 0.021333980839699507
+   }
+  },
+  {
+   "id": "search_hotels_d2c27c8f",
+   "compile_s": 0.005155000020749867,
+   "unconstrained": {
+    "text": "{\"properties\": {\"check_in_date\": {\"description\": \"The check-in date in YYYY-MM-DD format\", \"type\": \"string\"}, \"check_out_date\": {\"description\": \"The check-out date in YYYY-MM-DD format\", \"type\": \"string\"}, \"location\": {\"description\": \"The location of the hotel\", \"type\": \"string\"}, \"number_of_guests\": {\"description\": \"The number of guests\", \"type\": \"integer\"}, \"check_in_date\": {\"description\": \"The check-in date in YYYY-MM-DD format\", \"type\": \"string\"}, \"check_out_date\": {\"description\": \"The check-out date in YYYY-MM-DD format\", \"type\": \"string\"}, \"location\": {\"description\": \"The location of the hotel\", \"type\": \"string\"}, \"number_of_guests\": {\"description\": \"The number of guests\", \"type\": \"integer\"}, \"check_in_date\": {\"description\": \"The check-in date in YYYY-MM-DD format\", \"type\": \"string\"}, \"check_out_date\": {\"description",
+    "tokens": 256,
+    "seconds": 3.130698624998331,
+    "mask_seconds": 0,
+    "hit_limit": true,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"check_in_date\": \"2022-01-01\", \"check_out_date\": \"2022-01-15\", \"location\": \"New York\", \"number_of_guests\": 10}",
+    "tokens": 57,
+    "seconds": 0.6766248749918304,
+    "mask_seconds": 0.005831873044371605,
+    "hit_limit": false,
+    "parses": true,
+    "valid": true,
+    "mask_p50_ms": 0.024187000235542655
+   }
+  },
+  {
+   "id": "calculate_area_2f87dce1",
+   "compile_s": 0.004087583045475185,
+   "unconstrained": {
+    "text": "{\"properties\": {\"dimensions\": {\"properties\": {\"base\": {\"description\": \"The base of the triangle\", \"type\": \"number\"}, \"height\": {\"description\": \"The height of the triangle\", \"type\": \"number\"}, \"radius\": {\"description\": \"The radius of the circle\", \"type\": \"number\"}, \"width\": {\"description\": \"The width of the rectangle\", \"type\": \"number\"}}, \"required\": [\"shape\", \"dimensions\"], \"type\": [\"object\"], \"required\": [\"shape\", \"dimensions\"]}",
+    "tokens": 111,
+    "seconds": 1.2348222080036066,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"dimensions\": {\"properties\": {\"base\": {\"description\": \"The base of the triangle\", \"type\": \"number\"}, \"height\": {\"description\": \"The height of the triangle\", \"type\": \"number\"}, \"radius\": {\"description\": \"The radius of the circle\", \"type\": \"number\"}, \"width\": {\"description\": \"The width of the rectangle\", \"type\": \"number\"}}, \"required\": [\"shape\", \"dimensions\"], \"type\": [\"object\"], \"required\": [\"shape\", \"dimensions\"]}, \"shape\": \"circle\", \"dimensions.properties\": {\"properties\": {\"base\": {\"description\": \"The base of the triangle\", \"type\": \"number\"}, \"height\": {\"description\": \"The height of the triangle\", \"type\": \"number\"}, \"radius\": {\"description\": \"The radius of the circle\", \"type\": \"number\"}, \"width\": {\"description\": \"The width of the rectangle\", \"type\": \"number\"}}, \"required\": [\"shape\", \"dimensions\"], \"type\": [\"object\"], \"required\": [\"shape\", \"dimensions\"]}, \"shape.properties\": {\"properties\": {\"base\": {\"description\": \"The base of the triangle\", \"type\": \"number\"}, \"height\":",
+    "tokens": 256,
+    "seconds": 3.351452583039645,
+    "mask_seconds": 0.005205755936913192,
+    "hit_limit": true,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": 0.01068750862032175
+   }
+  },
+  {
+   "id": "create_invoice_29d1f29d",
+   "compile_s": 0.004875832994002849,
+   "unconstrained": {
+    "text": "Produce one realistic example value for this schema.\n{\"properties\": {\"customer_name\": {\"description\": \"The name of the customer\", \"type\": \"string\"}, \"items\": {\"items\": {\"properties\": {\"price\": {\"description\": \"The price of the product\", \"type\": \"number\"}, \"product_name\": {\"description\": \"The name of the product\", \"type\": \"string\"}, \"quantity\": {\"description\": \"The quantity of the product\", \"type\": \"integer\"}}, \"required\": [\"customer_name\", \"quantity\", \"price\"], \"type\": \"object\"}, \"type\": \"array\"}, \"total_amount\": {\"description\": \"The total amount of the invoice\", \"type\": \"number\"}}, \"required\": [\"customer_name\", \"quantity\", \"price\"], \"type\": \"object\"}",
+    "tokens": 173,
+    "seconds": 2.0895605409750715,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"customer_name\": \"John Doe\", \"items\": [{\"price\": 10.99, \"product_name\": \"Product A\", \"quantity\": 10, \"price_per_unit\": 1.99}, {\"price\": 12.99, \"product_name\": \"Product B\", \"quantity\": 12, \"price_per_unit\": 2.99}, {\"price\": 15.99, \"product_name\": \"Product C\", \"quantity\": 15, \"price_per_unit\": 3.99}, {\"price\": 18.99, \"product_name\": \"Product D\", \"quantity\": 18, \"price_per_unit\": 4.99}, {\"price\": 20.99, \"product_name\": \"Product E\", \"quantity\": 20, \"price_per_unit\": 5.99}, {\"price\": 25.99, \"product_name\": \"Product F\", \"quantity\": 25, \"price_per_unit\": 6.99}, {\"price\": 30.9",
+    "tokens": 256,
+    "seconds": 2.8510347079718485,
+    "mask_seconds": 0.0070541236200369895,
+    "hit_limit": true,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": 0.010082992957904935
+   }
+  },
+  {
+   "id": "calculate_area_f5284246",
+   "compile_s": 0.004628750029951334,
+   "unconstrained": {
+    "text": "Produce one realistic example value for this schema.\n\n{\n  \"properties\": {\n    \"dimensions\": {\n      \"properties\": {\n        \"base\": {\n          \"description\": \"The base of a triangle\",\n          \"type\": \"number\"},\n        \"height\": {\n          \"description\": \"The height of a triangle\",\n          \"type\": \"number\"},\n        \"length\": {\n          \"description\": \"The length of a rectangle\",\n          \"type\": \"number\"},\n        \"radius\": {\n          \"description\": \"The radius of a circle\",\n          \"type\": \"number\"},\n        \"width\": {\n          \"description\": \"The width of a rectangle\",\n          \"type\": \"number\"}\n      }\n    }\n  }\n}",
+    "tokens": 151,
+    "seconds": 2.294890958000906,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"dimensions\": {\"properties\": {\"base\": {\"description\": \"The base of a triangle\", \"type\": \"number\"}, \"height\": {\"description\": \"The height of a triangle\", \"type\": \"number\"}, \"length\": {\"description\": \"The length of a rectangle\", \"type\": \"number\"}, \"radius\": {\"description\": \"The radius of a circle\", \"type\": \"number\"}, \"width\": {\"description\": \"The width of a rectangle\", \"type\": \"number\"}}, \"shape\": {\"description\": \"The shape for which the area should be calculated\", \"type\": \"string\"}}, \"shape\": \"triangle\", \"required\": [\"shape\", \"dimensions\"], \"shape_type\": [\"number\"], \"required_type\": [\"number\"], \"required_type_name\": [\"number\"], \"required_type_name_value\": [\"number\"], \"required_type_name_value_value\": [\"number\"], \"required_type_name_value_value_value\": [\"number\"], \"required_type_name_value_value_value_value\": [\"number\"], \"required_type_name_value_value_value_value_value\": [\"number\"], \"required_type_name_",
+    "tokens": 256,
+    "seconds": 4.263332917005755,
+    "mask_seconds": 0.0035472956369630992,
+    "hit_limit": true,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": 0.01331249950453639
+   }
+  },
+  {
+   "id": "generate_invoice_939a2e83",
+   "compile_s": 0.0070661670179106295,
+   "unconstrained": {
+    "text": "{\"properties\": {\"customer_details\": {\"properties\": {\"address\": {\"description\": \"The address of the customer\", \"type\": \"string\"}, \"name\": {\"description\": \"The name of the customer\", \"type\": \"string\"}}, \"required\": [\"customer_details\", \"products\", \"total_amount\"], \"type\": \"object\"}, \"products\": {\"description\": \"The list of products in the invoice\", \"items\": {\"type\": \"string\"}, \"type\": \"array\"}, \"total_amount\": {\"description\": \"The total amount of the invoice\", \"type\": \"number\"}}",
+    "tokens": 125,
+    "seconds": 2.2559873330174014,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"customer_details\": {\"address\": \"123 Main Street, Anytown, USA\", \"name\": \"John Doe\", \"description\": \"John Doe is a customer\", \"required\": [\"customer_details\", \"products\", \"total_amount\"], \"type\": \"object\"}, \"products\": [\"123 Main Street, Anytown, USA\", \"123 Main Street, Anytown, USA\", \"123 Main Street, Anytown, USA\", \"123 Main Street, Anytown, USA\", \"123 Main Street, Anytown, USA\", \"123 Main Street, Anytown, USA\", \"123 Main Street, Anytown, USA\", \"123 Main Street, Anytown, USA\", \"123 Main Street, Anytown, USA\", \"123 Main Street, Anytown, USA\", \"123 Main Street, Anytown, USA\", \"123 Main Street, Anytown, USA\", \"123 Main Street, Anytown, USA\", \"123 Main Street, Anytown, USA\", \"123 Main Street, Anytown, USA\", \"123 Main Street, Anytown, USA",
+    "tokens": 256,
+    "seconds": 5.185391457984224,
+    "mask_seconds": 0.009973503707442433,
+    "hit_limit": true,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": 0.021416490199044347
+   }
+  },
+  {
+   "id": "calculate_volume_3ab76764",
+   "compile_s": 0.010528124985285103,
+   "unconstrained": {
+    "text": "{\"properties\": {\"base_radius\": {\"description\": \"The radius of the cylinder base\", \"type\": \"number\"}, \"height\": {\"description\": \"The height of the cylinder\", \"type\": \"number\"}, \"radius\": {\"description\": \"The radius of the sphere\", \"type\": \"number\"}, \"shape\": {\"description\": \"The shape to calculate the volume of\", \"enum\": [\"sphere\", \"cube\", \"cylinder\"], \"type\": \"string\"}, \"side\": {\"description\": \"The length of the side of the cube\", \"type\": \"number\"}}, \"required\": [\"shape\"], \"type\": \"object\"}",
+    "tokens": 132,
+    "seconds": 2.972919291991275,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": true,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"base_radius\": 10, \"height\": 10, \"radius\": 10, \"shape\": \"sphere\", \"side\": 10}",
+    "tokens": 36,
+    "seconds": 0.4728423749911599,
+    "mask_seconds": 0.0038843731163069606,
+    "hit_limit": false,
+    "parses": true,
+    "valid": true,
+    "mask_p50_ms": 0.06670801667496562
+   }
+  },
+  {
+   "id": "calculate_carbon_footprint_fc08259b",
+   "compile_s": 0.005109457997605205,
+   "unconstrained": {
+    "text": "Produce one realistic example value for this schema.\n\n{\"properties\": {\"distance\": {\"description\": \"The distance traveled in kilometers\", \"type\": \"number\"}, \"fuel_efficiency\": {\"description\": \"The fuel efficiency of the vehicle in kilometers per liter\", \"type\": \"number\"}, \"passenger_count\": {\"description\": \"The number of passengers in the vehicle\", \"type\": \"integer\"}, \"vehicle_type\": {\"description\": \"The type of vehicle used\", \"type\": \"string\"}}, \"required\": [\"distance\", \"vehicle_type\", \"fuel_efficiency\"], \"type\": \"object\"}",
+    "tokens": 128,
+    "seconds": 1.5072472500032745,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"distance\": 1000, \"fuel_efficiency\": 20, \"passenger_count\": 100, \"vehicle_type\": \"bus\"}",
+    "tokens": 37,
+    "seconds": 0.47598599997581914,
+    "mask_seconds": 0.003853044123388827,
+    "hit_limit": false,
+    "parses": true,
+    "valid": true,
+    "mask_p50_ms": 0.08920847903937101
+   }
+  },
+  {
+   "id": "calculate_area_092f0b0f",
+   "compile_s": 0.004475667024962604,
+   "unconstrained": {
+    "text": "{\"properties\": {\"dimensions\": {\"properties\": {\"base\": {\"description\": \"The base of the shape (for triangle)\", \"type\": \"number\"}, \"height\": {\"description\": \"The height of the shape (for triangle)\", \"type\": \"number\"}, \"radius\": {\"description\": \"The radius of the shape (for circle)\", \"type\": \"number\"}, \"side_length\": {\"description\": \"The side length of the shape (for square)\", \"type\": \"number\"}}, \"required\": [\"side_length\", \"base\", \"height\", \"radius\"], \"type\": \"object\"}",
+    "tokens": 124,
+    "seconds": 1.3833850839873776,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"dimensions\": {\"base\": 1, \"height\": 2, \"radius\": 3, \"side_length\": 4}, \"shape\": \"square\"}",
+    "tokens": 35,
+    "seconds": 0.4377155000111088,
+    "mask_seconds": 0.002245333860628307,
+    "hit_limit": false,
+    "parses": true,
+    "valid": true,
+    "mask_p50_ms": 0.024291512090712786
+   }
+  },
+  {
+   "id": "calculate_area_3fc4cc19",
+   "compile_s": 0.004052833013702184,
+   "unconstrained": {
+    "text": "{\"properties\": {\"dimensions\": {\"properties\": {\"length\": {\"description\": \"The length of the rectangle\", \"type\": \"number\"}, \"radius\": {\"description\": \"The radius of the circle\", \"type\": \"number\"}, \"side\": {\"description\": \"The side length of the square\", \"type\": \"number\"}, \"width\": {\"description\": \"The width of the rectangle\", \"type\": \"number\"}}, \"type\": \"object\"}}",
+    "tokens": 94,
+    "seconds": 1.0538821250083856,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"dimensions\": {\"properties\": {\"length\": {\"description\": \"The length of the rectangle\", \"type\": \"number\"}, \"radius\": {\"description\": \"The radius of the circle\", \"type\": \"number\"}, \"side\": {\"description\": \"The side length of the square\", \"type\": \"number\"}, \"width\": {\"description\": \"The width of the rectangle\", \"type\": \"number\"}}, \"type\": \"object\"}, \"shape\": \"square\", \"required\": [\"shape\", \"dimensions\"], \"type\": \"object\"}",
+    "tokens": 112,
+    "seconds": 1.2608364160405472,
+    "mask_seconds": 0.003165914327837527,
+    "hit_limit": false,
+    "parses": true,
+    "valid": true,
+    "mask_p50_ms": 0.011374999303370714
+   }
+  },
+  {
+   "id": "find_nearest_hotels_90112305",
+   "compile_s": 0.004209208011161536,
+   "unconstrained": {
+    "text": "Produce one realistic example value for this schema.\n\nJSON Schema:\n{\"properties\": {\"location\": {\"description\": \"The location to search for hotels\", \"type\": \"string\"}, \"price_range\": {\"properties\": {\"max_price\": {\"description\": \"The maximum price per night\", \"type\": \"number\"}, \"min_price\": {\"description\": \"The minimum price per night\", \"type\": \"number\"}}, \"required\": [\"location\", \"radius\", \"price_range\"], \"type\": \"object\"}, \"radius\": {\"description\": \"The search radius in kilometers\", \"type\": \"number\"}}, \"required\": [\"location\", \"radius\", \"price_range\"], \"type\": \"object\"}",
+    "tokens": 150,
+    "seconds": 1.8226908749784343,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"location\": \"New York\", \"price_range\": {\"max_price\": 100, \"min_price\": 50}, \"radius\": 10}",
+    "tokens": 39,
+    "seconds": 0.48943554202560335,
+    "mask_seconds": 0.003315331880003214,
+    "hit_limit": false,
+    "parses": true,
+    "valid": true,
+    "mask_p50_ms": 0.04481250653043389
+   }
+  },
+  {
+   "id": "calculate_area_033607ff",
+   "compile_s": 0.0038705840124748647,
+   "unconstrained": {
+    "text": "{\"properties\": {\"base\": {\"description\": \"The base of the triangle (if applicable)\", \"type\": \"number\"}, \"height\": {\"description\": \"The height of the triangle (if applicable)\", \"type\": \"number\"}, \"length\": {\"description\": \"The length of the rectangle (if applicable)\", \"type\": \"number\"}, \"radius\": {\"description\": \"The radius of the circle (if applicable)\", \"type\": \"number\"}, \"shape\": {\"description\": \"The type of shape (circle, square, rectangle, triangle)\", \"type\": \"string\"}, \"side\": {\"description\": \"The length of the side (if applicable)\", \"type\": \"number\"}, \"width\": {\"description\": \"The width of the rectangle (if applicable)\", \"type\": \"number\"}}, \"required\": [\"shape\"], \"type\": \"object\"}",
+    "tokens": 174,
+    "seconds": 1.9414667499950156,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": true,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"base\": 1, \"height\": 2, \"length\": 3, \"radius\": 4, \"shape\": \"circle\", \"side\": 5, \"width\": 6}",
+    "tokens": 42,
+    "seconds": 0.5208813329809345,
+    "mask_seconds": 0.003343834192492068,
+    "hit_limit": false,
+    "parses": true,
+    "valid": true,
+    "mask_p50_ms": 0.04387501394376159
+   }
+  },
+  {
+   "id": "search_news_9794a1ea",
+   "compile_s": 0.004318417049944401,
+   "unconstrained": {
+    "text": "Produce one realistic example value for this schema.\n\n{\"properties\": {\"date_range\": {\"properties\": {\"end_date\": {\"description\": \"The end date of the news articles\", \"type\": \"string\"}, \"start_date\": {\"description\": \"The start date of the news articles\", \"type\": \"string\"}}, \"type\": \"object\"}, \"keywords\": {\"description\": \"The keywords to search for\", \"items\": {\"type\": \"string\"}, \"type\": \"array\"}, \"language\": {\"description\": \"The language of the news articles\", \"type\": \"string\"}}, \"required\": [\"keywords\"], \"type\": \"object\"}",
+    "tokens": 137,
+    "seconds": 1.8674352079979144,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"keywords\": [\"the_news_articles\", \"the_news_articles_type\", \"the_news_articles_type_description\", \"the_news_articles_type_description_description\", \"the_news_articles_type_description_description\", \"the_news_articles_type_description_description\", \"the_news_articles_type_description_description\", \"the_news_articles_type_description_description\", \"the_news_articles_type_description_description\", \"the_news_articles_type_description_description\", \"the_news_articles_type_description_description\", \"the_news_articles_type_description_description\", \"the_news_articles_type_description_description\", \"the_news_articles_type_description_description\", \"the_news_articles_type_description_description\", \"the_news_articles_type_description_description\", \"the_news_articles_type_description_description\", \"the_news_articles_type_description_description\", \"the_news_articles_type_description_description\", \"the_news_articles_type_description_description\", \"the_news_",
+    "tokens": 256,
+    "seconds": 3.2136295000091195,
+    "mask_seconds": 0.0036600794410333037,
+    "hit_limit": true,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": 0.010145507985725999
+   }
+  },
+  {
+   "id": "calculate_area_12486ef8",
+   "compile_s": 0.004150332999415696,
+   "unconstrained": {
+    "text": "{\"properties\": {\"dimensions\": {\"properties\": {\"base\": {\"description\": \"The base of the triangle\", \"type\": \"number\"}, \"height\": {\"description\": \"The height of the triangle\", \"type\": \"number\"}, \"radius\": {\"description\": \"The radius of the circle\", \"type\": \"number\"}, \"side\": {\"description\": \"The length of a side of the square\", \"type\": \"number\"}}, \"required\": [\"radius\", \"side\", \"base\", \"height\"], \"type\": \"object\"}",
+    "tokens": 110,
+    "seconds": 1.2399480839958414,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"dimensions\": {\"base\": 1, \"height\": 2, \"radius\": 3, \"side\": 4}, \"shape\": \"circle\"}",
+    "tokens": 33,
+    "seconds": 0.42584070801967755,
+    "mask_seconds": 0.002351874078158289,
+    "hit_limit": false,
+    "parses": true,
+    "valid": true,
+    "mask_p50_ms": 0.03435398684814572
+   }
+  },
+  {
+   "id": "calculate_tax_07b872b9",
+   "compile_s": 0.003585416008718312,
+   "unconstrained": {
+    "text": "Produce one realistic example value for this schema.\n\n{\"properties\": {\"income\": {\"description\": \"The annual income\", \"type\": \"number\"}, \"tax_brackets\": {\"items\": {\"properties\": {\"range\": {\"description\": \"The income range for the tax bracket\", \"items\": {\"type\": \"number\"}, \"type\": \"array\"}, \"rate\": {\"description\": \"The tax rate for the bracket\", \"type\": \"number\"}}, \"required\": [\"income\", \"tax_brackets\"], \"type\": \"object\"}, \"type\": \"array\"}}, \"required\": [\"income\", \"tax_brackets\"], \"type\": \"object\"}",
+    "tokens": 141,
+    "seconds": 1.6049762080074288,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"income\": 100000, \"tax_brackets\": [{\"range\": [100000, 1000000], \"rate\": 0.05}, {\"range\": [1000000, 10000000], \"rate\": 0.05}, {\"range\": [10000000, 100000000], \"rate\": 0.05}, {\"range\": [100000000, 1000000000], \"rate\": 0.05}, {\"range\": [1000000000, 10000000000], \"rate\": 0.05}, {\"range\": [10000000000, 100000000000], \"rate\": 0.05}, {\"range\": [100000000000, 10000000",
+    "tokens": 256,
+    "seconds": 3.4908552920096554,
+    "mask_seconds": 0.006931840849574655,
+    "hit_limit": true,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": 0.0100834877230227
+   }
+  },
+  {
+   "id": "calculate_area_bdc90cb9",
+   "compile_s": 0.005804333020932972,
+   "unconstrained": {
+    "text": "{\"properties\": {\"dimensions\": {\"description\": \"The dimensions required to calculate the area of the shape\", \"properties\": {\"base\": {\"description\": \"The base of the triangle\", \"type\": \"number\"}, \"height\": {\"description\": \"The height of the triangle\", \"type\": \"number\"}, \"radius\": {\"description\": \"The radius of the circle\", \"type\": \"number\"}, \"side\": {\"description\": \"The side length of the square\", \"type\": \"number\"}}, \"required\": [\"radius\", \"base\", \"height\", \"side\"], \"type\": \"object\"}",
+    "tokens": 123,
+    "seconds": 1.4258554170373827,
+    "mask_seconds": 0,
+    "hit_limit": false,
+    "parses": false,
+    "valid": false,
+    "mask_p50_ms": null
+   },
+   "constrained": {
+    "text": "{\"dimensions\": {\"base\": 1, \"height\": 2, \"radius\": 3, \"side\": 4}, \"shape\": \"circle\"}",
+    "tokens": 33,
+    "seconds": 0.4309713750262745,
+    "mask_seconds": 0.00042129430221393704,
+    "hit_limit": false,
+    "parses": true,
+    "valid": true,
+    "mask_p50_ms": 0.01116652856580913
+   }
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+[
+ {
+  "case": "raw control byte in a length-bounded string",
+  "schema": {
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 5
+  },
+  "text": "\"a\u0001b\"",
+  "python_json_and_jsonschema": "invalid JSON",
+  "gramask": false,
+  "xgrammar": true,
+  "llguidance": false
+ },
+ {
+  "case": "raw control byte in a plain string",
+  "schema": {
+   "type": "string"
+  },
+  "text": "\"a\u0001b\"",
+  "python_json_and_jsonschema": "invalid JSON",
+  "gramask": false,
+  "xgrammar": false,
+  "llguidance": false
+ },
+ {
+  "case": "day 31 in a date",
+  "schema": {
+   "type": "string",
+   "format": "date"
+  },
+  "text": "\"2024-01-31\"",
+  "python_json_and_jsonschema": "valid",
+  "gramask": false,
+  "xgrammar": true,
+  "llguidance": true
+ },
+ {
+  "case": "leap second in date-time",
+  "schema": {
+   "type": "string",
+   "format": "date-time"
+  },
+  "text": "\"2016-12-31T23:59:60Z\"",
+  "python_json_and_jsonschema": "valid",
+  "gramask": false,
+  "xgrammar": true,
+  "llguidance": true
+ },
+ {
+  "case": "negative zero integer",
+  "schema": {
+   "type": "integer"
+  },
+  "text": "-0",
+  "python_json_and_jsonschema": "valid",
+  "gramask": true,
+  "xgrammar": false,
+  "llguidance": true
+ },
+ {
+  "case": "lone surrogate escape",
+  "schema": {
+   "type": "string"
+  },
+  "text": "\"\\udc00\"",
+  "python_json_and_jsonschema": "valid",
+  "gramask": false,
+  "xgrammar": true,
+  "llguidance": false
+ },
+ {
+  "case": "DEL character in a string",
+  "schema": {
+   "type": "string"
+  },
+  "text": "\"a\u007fb\"",
+  "python_json_and_jsonschema": "valid",
+  "gramask": true,
+  "xgrammar": true,
+  "llguidance": false
+ }
+]
