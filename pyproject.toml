@@ -1,0 +1,27 @@
+[project]
+name = "gramask"
+version = "0.1.0"
+description = "Exact grammar-constrained decoding: token masks from JSON Schema and EBNF via a pushdown automaton over the tokenizer trie"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Rishi Golechha" }]
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.0", "numba>=0.60", "jsonschema>=4.20"]
+
+[project.scripts]
+gramask = "gramask.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["gramask"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: needs a cached Hugging Face tokenizer or model"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
