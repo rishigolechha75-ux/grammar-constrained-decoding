@@ -1,6 +1,6 @@
-# Walkthrough
+# How it works
 
-A guide to understanding this project well enough to explain and defend every part of it.
+Longer design notes: the reasoning, what was measured, and what didn't work.
 
 ## 1. The problem
 
@@ -80,7 +80,7 @@ schema/EBNF -> IR (bytes) -> per-rule DFAs (interned) -> engine (stacks + trie w
 - **Agreement**: where masks differ, `disagreements.py` buckets the differing tokens and `spot_checks.py` reduces each cause to one input, judged by `json.loads` + `jsonschema`. The xgrammar control-character case is a real validity bug in that configuration; the date/time cases are gramask being too strict.
 - **End to end**: the generation run shows the practical effect. Constraints turn 0/40 valid into 24/40, and every finished output is valid; the remaining 16 hit the token limit.
 
-## 6. Likely interview questions
+## 6. Questions that come up
 
 1. **Why can't you just validate the output afterwards and retry?** Retries cost full generations and can fail repeatedly; a small model almost never produced valid JSON here (0/40). Masking guarantees validity of every finished output in one pass.
 2. **How do you handle a token like `", "` that spans several grammar symbols?** The grammar is over bytes; a token is accepted if stepping the automaton through all its bytes never hits a dead state.
